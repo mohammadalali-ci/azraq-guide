@@ -1,80 +1,66 @@
-# AZRAQ GUIDE
+<p align="center">
+  <img src="assets/azraq-guide-logo.png" alt="Azraq Guide logo" width="220">
+</p>
 
-### دليل مخيم الأزرق
+<h1 align="center">AZRAQ GUIDE</h1>
+<h3 align="center">دليل مخيم الأزرق</h3>
 
-**A better way to find your way around Azraq Camp.**
+<p align="center">
+  <strong>A better way to find your way around Azraq Camp.</strong><br>
+  خريطة ذكية… تنقّل أسهل… حياة أفضل.
+</p>
 
-An interactive map designed to make finding places and navigating around Azraq Camp easier.
-
-\<p align="center">   \<a href="[https://dalilazraq.netlify.app/](https://dalilazraq.netlify.app/)">     \<img src="assets/azraq-guide-logo.png" alt="Azraq Guide" width="110">   \</a> \</p>
-
-\<p align="center">
-&#x20; \<a href="[https://dalilazraq.netlify.app/](https://dalilazraq.netlify.app/)">Live Map\</a>
-&#x20; ·
-&#x20; \<a href="[https://github.com/mohammadalali-ci/azraq-guide](https://github.com/mohammadalali-ci/azraq-guide)">Source Code\</a>
-&#x20; ·
-&#x20; \<a href="[https://github.com/mohammadalali-ci/azraq-guide/issues](https://github.com/mohammadalali-ci/azraq-guide/issues)">Report an Issue\</a>
-\</p>
+<p align="center">
+  <a href="https://dalilazraq.netlify.app/"><strong>↗ Open Live Map</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/mohammadalali-ci/azraq-guide">Source Code</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/mohammadalali-ci/azraq-guide/issues">Report an Issue</a>
+</p>
 
 ---
 
-## Explore the map
+## Explore Azraq Guide
 
-\<p align="center">
-&#x20; \<a href="[https://dalilazraq.netlify.app/](https://dalilazraq.netlify.app/)">
-&#x20;   \<img src="assets/README-cover.png" alt="Open Azraq Guide live map" width="100%">
-&#x20; \</a>
-&#x20; \<br>
-&#x20; \<sub>Click the image to open the live application.\</sub>
-\</p>
+<p align="center">
+  <a href="https://dalilazraq.netlify.app/">
+    <img src="assets/README-cover.png" alt="Azraq Guide project overview" width="100%">
+  </a>
+</p>
 
-## The project
+<p align="center"><sub>Select the image to open the live map.</sub></p>
 
-Azraq Guide is a mapping and navigation project focused on Azraq Refugee Camp in Jordan.
+## About the project
 
-The idea is simple: make important places easier to find and help people move around the camp with greater confidence.
+**Azraq Guide** is a community-focused mapping project for Azraq Refugee Camp in Jordan. It aims to make important places, services, and landmarks easier to find through a clear, accessible map experience.
 
-Instead of relying only on written directions or asking for locations, users can explore places through an interactive map.
+The project is built around a practical local need: helping people understand where destinations are and how they can reach them.
 
-The project is being developed with a focus on practical use, clear presentation, and the real geography of the camp.
+## Key features
 
-## What it offers
+- **Interactive map** — explore locations across Azraq Camp.
+- **Destination discovery** — find important places and services.
+- **Search** — locate destinations on the map.
+- **Route exploration** — view routes where reliable map data is available.
+- **Responsive experience** — use the application on desktop and mobile.
 
-| Feature                   | Description                                                    |
-| ------------------------- | -------------------------------------------------------------- |
-| Interactive map           | Explore locations across Azraq Camp.                           |
-| Places directory          | Find important services and destinations.                      |
-| Location search           | Search for places on the map.                                  |
-| Navigation                | Find routes between locations where map data supports routing. |
-| Mobile-friendly interface | Access the map from different screen sizes.                    |
+<p align="center">
+  <img src="assets/map-preview.png" alt="Map preview" width="100%">
+</p>
 
-## Project preview
+## Project visuals
 
-\<p align="center">   \<img src="assets/features-overview\.png" alt="Azraq Guide features overview" width="100%"> \</p>
+<p align="center">
+  <img src="assets/features-overview.png" alt="Azraq Guide feature overview" width="100%">
+</p>
 
-\<p align="center">   \<img src="assets/app-promo.png" alt="Azraq Guide application preview" width="100%"> \</p>
+## Open the live application
 
-## Built for a real place
-
-Azraq Guide is not intended to be just another map interface.
-
-It focuses on a specific community and a real-world navigation challenge: finding services, facilities, and destinations inside a large camp.
-
-Accuracy matters. Locations and routes should reflect verified information, and missing map data should be improved carefully rather than replaced with assumptions.
-
-## Technology
-
-The project uses web technologies to provide an interactive mapping experience.
-
-For the exact libraries, frameworks, and dependencies, refer to the source code and project configuration files.
-
-## Open the application
-
-**Live application:**
-[https://dalilazraq.netlify.app/](https://dalilazraq.netlify.app/)
-
-**GitHub repository:**
-[https://github.com/mohammadalali-ci/azraq-guide](https://github.com/mohammadalali-ci/azraq-guide)
+<p align="center">
+  <a href="https://dalilazraq.netlify.app/">
+    <strong>dalilazraq.netlify.app ↗</strong>
+  </a>
+</p>
 
 ## Run locally
 
@@ -90,49 +76,27 @@ For the exact libraries, frameworks, and dependencies, refer to the source code 
    cd azraq-guide
    ```
 
-3. Install dependencies if the project uses a package manager:
+3. Open the project using your preferred local development server.
 
-   ```bash
-   npm install
-   ```
+> The exact build and run commands depend on the project's current configuration. Check the repository files before installing dependencies or running scripts.
 
-4. Start the development server using the command defined in `package.json`:
+## Data accuracy and responsible use
 
-   ```bash
-   npm run dev
-   ```
+Map data should be verified before being treated as authoritative. Routes and destinations must respect buildings, restricted areas, and local safety guidance. GPS accuracy can vary by device and signal conditions.
 
-> The commands above assume a Node.js-based project. Check the repository configuration if your local setup uses a different workflow.
+## Contribute
 
-## Deployment
+Found a missing destination or an incorrect location? Please open an issue in the repository with a clear description and, when possible, supporting details.
 
-The live version is hosted on Netlify.
+## Links
 
-Updates pushed to the connected deployment branch can be published through the configured Netlify deployment workflow.
-
-## Data accuracy & safety
-
-Map information should be checked before being treated as authoritative.
-
-- Locations should be based on reliable information.
-- Routes should avoid buildings, restricted areas, and unsafe passages.
-- Users should follow local guidance and respect access restrictions.
-- GPS accuracy may vary depending on the device and available signal.
-
-## Contributing
-
-Suggestions, corrections, and improvements are welcome.
-
-If you find an incorrect location, a missing destination, or a technical issue, please open an issue in the repository.
-
-## License
-
-Please refer to the repository's license file for the terms governing the use and distribution of this project.
+- **Live website:** https://dalilazraq.netlify.app/
+- **GitHub repository:** https://github.com/mohammadalali-ci/azraq-guide
+- **Issues:** https://github.com/mohammadalali-ci/azraq-guide/issues
 
 ---
 
-\<p align="center">
-&#x20; \<strong>AZRAQ GUIDE\</strong>
-&#x20; \<br>
-&#x20; Making places easier to find.
-\</p>
+<p align="center">
+  <strong>AZRAQ GUIDE</strong><br>
+  Making places easier to find.
+</p>
