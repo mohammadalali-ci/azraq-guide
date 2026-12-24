@@ -1,150 +1,138 @@
-<div align="center">
+# AZRAQ GUIDE
 
-<img src="assets/azraq-guide-logo.png" alt="شعار دليل مخيم الأزرق" width="150">
+### دليل مخيم الأزرق
 
-# دليل مخيم الأزرق | Azraq Guide
+**A better way to find your way around Azraq Camp.**
 
-### خريطة ذكية… تنقّل أسهل… حياة أفضل
+An interactive map designed to make finding places and navigating around Azraq Camp easier.
 
-**A community-focused navigation guide for Azraq Camp, Jordan.**
+\<p align="center">   \<a href="[https://dalilazraq.netlify.app/](https://dalilazraq.netlify.app/)">     \<img src="assets/azraq-guide-logo.png" alt="Azraq Guide" width="110">   \</a> \</p>
 
-[![Live Website](https://img.shields.io/badge/Live%20Website-Open%20Azraq%20Guide-16865b?style=for-the-badge&logo=googlemaps&logoColor=white)](https://dalilazraq.netlify.app/)
-[![GitHub Repository](https://img.shields.io/badge/GitHub-Source%20Code-173f70?style=for-the-badge&logo=github)](https://github.com/mohammadalali-ci/azraq-guide)
-
-[**افتح دليل مخيم الأزرق**](https://dalilazraq.netlify.app/) · [**مستودع GitHub**](https://github.com/mohammadalali-ci/azraq-guide) · [**الإبلاغ عن مشكلة**](https://github.com/mohammadalali-ci/azraq-guide/issues)
-
-</div>
-
----
-
-<p align="center">
-  <img src="assets/README-cover.png" alt="غلاف مشروع دليل مخيم الأزرق" width="100%">
-</p>
-
-## 🇯🇴 عن المشروع | About the Project
-
-**دليل مخيم الأزرق (Azraq Guide)** هو مشروع رقمي مجتمعي يهدف إلى تسهيل الوصول إلى المواقع والخدمات والمعالم داخل مخيم الأزرق في الأردن، من خلال خريطة تفاعلية وواجهة عربية تساعد المستخدم على استكشاف الأماكن وتحديد نقطة الانطلاق والوجهة.
-
-Azraq Guide is a community-focused digital navigation project designed to help people find places, services, and landmarks across Azraq Camp, Jordan. It provides an Arabic-friendly map experience with destination search and route-planning options.
-
-> **رؤية المشروع:** تسهيل الوصول إلى الخدمات والمرافق، وتحسين تجربة التنقّل والمعلومات المكانية داخل المخيم.
-
-## 🌐 جرّب الموقع | Live Demo
-
-<div align="center">
-
-### [dalilazraq.netlify.app](https://dalilazraq.netlify.app/)
-
-**الموقع متاح عبر الإنترنت — استضافة Netlify**
-
-</div>
-
-## ✨ المميزات | Features
-
-- **خريطة تفاعلية:** استكشاف المخيم ومشاهدة المواقع والطرق المتاحة.
-- **البحث عن الوجهات:** البحث عن الأماكن المسجلة مثل المساجد والأسواق والمراكز والخدمات.
-- **تحديد نقطة الانطلاق والوجهة:** اختيار «من» و«إلى» لتخطيط الرحلة.
-- **أنماط التنقّل:** خيارات للمشي والسيارة بحسب بيانات المسارات المتوفرة.
-- **تحديد الموقع الجغرافي:** الاستفادة من GPS بعد منح المتصفح الإذن.
-- **عرض الخريطة:** خيارات عرض وطبقات خريطة بحسب ما يتيحه التطبيق.
-- **واجهة عربية:** تجربة استخدام واضحة ومناسبة للمستخدمين الناطقين بالعربية.
-
-<p align="center">
-  <img src="assets/features-overview.png" alt="نظرة عامة على مميزات دليل الأزرق" width="100%">
-</p>
-
-## 🗺️ صور من المشروع | Project Preview
-
-<p align="center">
-  <img src="assets/app-promo.png" alt="معاينة تطبيق دليل مخيم الأزرق" width="100%">
-</p>
-
-<!-- إذا كانت لديك لقطات شاشة حقيقية من الموقع، أضفها هنا بدلاً من الصور الترويجية أو بجانبها. -->
-
-## 🧭 طريقة الاستخدام | How to Use
-
-1. افتح [الموقع](https://dalilazraq.netlify.app/) من الهاتف أو الكمبيوتر.
-2. اسمح بالوصول إلى الموقع الجغرافي إذا أردت استخدام موقعك الحالي.
-3. ابحث عن الوجهة أو اخترها من الأماكن المتاحة.
-4. حدّد نقطة البداية والوجهة.
-5. اختر نمط التنقّل المناسب: مشي أو سيارة.
-6. راجع المسار المعروض على الخريطة قبل بدء الحركة.
-
-## 🛠️ التقنيات | Technology
-
-يستخدم المشروع تقنيات الويب لعرض واجهة تفاعلية تعمل من خلال المتصفح. حدّث هذه القائمة إذا أضفت أو أزلت تقنيات من ملفات المشروع:
-
-- HTML
-- CSS
-- JavaScript
-- خرائط ومصادر بيانات مكانية وفق إعدادات المشروع
-- واجهة تحديد الموقع الجغرافي في المتصفح، عند تفعيلها
-
-## 🚀 الاستضافة والنشر | Hosting & Deployment
-
-الموقع منشور حالياً على **Netlify**:
-
-**الرابط المباشر:** https://dalilazraq.netlify.app/
-
-المستودع البرمجي على GitHub:
-
-**GitHub:** https://github.com/mohammadalali-ci/azraq-guide
-
-### تحديث الموقع
-
-إذا كان مستودع GitHub مربوطاً بموقع Netlify، فإن رفع التعديلات إلى فرع النشر المحدد يمكن أن يؤدي إلى نشر نسخة جديدة تلقائياً. لإعداد الربط أو مراجعته:
-
-1. افتح [لوحة Netlify](https://app.netlify.com/).
-2. افتح موقع `dalilazraq`.
-3. ادخل إلى إعدادات النشر أو **Project configuration → Build & deploy**.
-4. تأكد من أن مستودع GitHub الصحيح مربوط بالموقع وأن فرع النشر وإعدادات مجلد النشر صحيحة.
-
-للمساعدة، راجع [دليل Netlify للنشر من مستودع Git](https://docs.netlify.com/start/quickstarts/deploy-from-repository/).
-
-## 📦 تشغيل المشروع محلياً | Run Locally
-
-1. نزّل ملفات المستودع من GitHub أو استخدم **Code → Download ZIP**.
-2. فك ضغط الملفات.
-3. افتح مجلد المشروع.
-4. شغّل الموقع باستخدام خادم محلي عند اختبار ميزات مثل تحديد الموقع الجغرافي.
-5. افتح الموقع في المتصفح.
-
-يمكن استخدام إضافة **Live Server** في Visual Studio Code إذا كان المشروع موقعاً ثابتاً يعتمد على HTML وCSS وJavaScript.
-
-> إذا كان المشروع يحتاج إلى أدوات بناء أو تثبيت حزم، أضف أوامر التشغيل الفعلية الخاصة به هنا. لا تستخدم أوامر `npm` إلا إذا كان المشروع يحتوي على ملف `package.json` ويحتاج إليها.
-
-## 🤝 المساهمة | Contributing
-
-نرحّب بالملاحظات والاقتراحات التي تساعد على تطوير الدليل وتحسين فائدته للمجتمع.
-
-- أرسل ملاحظة أو بلّغ عن مشكلة من خلال [GitHub Issues](https://github.com/mohammadalali-ci/azraq-guide/issues).
-- اقترح إضافة موقع أو مرفق مع معلومات واضحة يمكن التحقق منها.
-- عند الإبلاغ عن موقع غير دقيق، اذكر اسم المكان ووصفاً يساعد على تحديده.
-- لا تنشر بيانات شخصية أو معلومات حساسة عن سكان المخيم.
-
-## 🔐 الخصوصية والسلامة | Privacy & Safety
-
-- ميزة تحديد الموقع الجغرافي تحتاج إلى إذن المستخدم من المتصفح.
-- لا ترفع بيانات شخصية أو قوائم أسماء أو أرقام هواتف أو معلومات حساسة إلى المستودع العام.
-- تعتمد دقة المسارات على اكتمال وصحة بيانات الطرق والمباني والممرات.
-- قد لا تكون جميع الممرات أو الأسوار أو المناطق المغلقة ممثلة على الخريطة؛ تحقق من الطريق على أرض الواقع واتبع الإرشادات المحلية.
-- قد تحتاج صور الأقمار الصناعية وطبقات الخرائط وبعض الخدمات الخارجية إلى اتصال بالإنترنت.
-- راجع شروط استخدام وإسناد مصادر الخرائط والبيانات التي يعتمد عليها المشروع.
-
-## 📍 حالة المشروع | Project Status
-
-المشروع منشور وقابل للتطوير المستمر. قد تتغير تغطية الأماكن ودقة بيانات المسارات مع تحديث البيانات والتحقق الميداني ومساهمات المجتمع.
-
-## 📄 الترخيص | License
-
-لم يُذكر ترخيص للمشروع بعد. قبل إضافة ترخيص، تأكد من امتلاك حقوق نشر الكود والصور والبيانات. يمكنك بعد ذلك إضافة ملف `LICENSE` وتحديث هذا القسم باسم الترخيص المختار.
+\<p align="center">
+&#x20; \<a href="[https://dalilazraq.netlify.app/](https://dalilazraq.netlify.app/)">Live Map\</a>
+&#x20; ·
+&#x20; \<a href="[https://github.com/mohammadalali-ci/azraq-guide](https://github.com/mohammadalali-ci/azraq-guide)">Source Code\</a>
+&#x20; ·
+&#x20; \<a href="[https://github.com/mohammadalali-ci/azraq-guide/issues](https://github.com/mohammadalali-ci/azraq-guide/issues)">Report an Issue\</a>
+\</p>
 
 ---
 
-<div align="center">
+## Explore the map
 
-### صُمّم لخدمة مجتمع مخيم الأزرق
+\<p align="center">
+&#x20; \<a href="[https://dalilazraq.netlify.app/](https://dalilazraq.netlify.app/)">
+&#x20;   \<img src="assets/README-cover.png" alt="Open Azraq Guide live map" width="100%">
+&#x20; \</a>
+&#x20; \<br>
+&#x20; \<sub>Click the image to open the live application.\</sub>
+\</p>
 
-**Azraq Guide — Find your way. Stay connected.**
+## The project
 
-</div>
+Azraq Guide is a mapping and navigation project focused on Azraq Refugee Camp in Jordan.
+
+The idea is simple: make important places easier to find and help people move around the camp with greater confidence.
+
+Instead of relying only on written directions or asking for locations, users can explore places through an interactive map.
+
+The project is being developed with a focus on practical use, clear presentation, and the real geography of the camp.
+
+## What it offers
+
+| Feature                   | Description                                                    |
+| ------------------------- | -------------------------------------------------------------- |
+| Interactive map           | Explore locations across Azraq Camp.                           |
+| Places directory          | Find important services and destinations.                      |
+| Location search           | Search for places on the map.                                  |
+| Navigation                | Find routes between locations where map data supports routing. |
+| Mobile-friendly interface | Access the map from different screen sizes.                    |
+
+## Project preview
+
+\<p align="center">   \<img src="assets/features-overview\.png" alt="Azraq Guide features overview" width="100%"> \</p>
+
+\<p align="center">   \<img src="assets/app-promo.png" alt="Azraq Guide application preview" width="100%"> \</p>
+
+## Built for a real place
+
+Azraq Guide is not intended to be just another map interface.
+
+It focuses on a specific community and a real-world navigation challenge: finding services, facilities, and destinations inside a large camp.
+
+Accuracy matters. Locations and routes should reflect verified information, and missing map data should be improved carefully rather than replaced with assumptions.
+
+## Technology
+
+The project uses web technologies to provide an interactive mapping experience.
+
+For the exact libraries, frameworks, and dependencies, refer to the source code and project configuration files.
+
+## Open the application
+
+**Live application:**
+[https://dalilazraq.netlify.app/](https://dalilazraq.netlify.app/)
+
+**GitHub repository:**
+[https://github.com/mohammadalali-ci/azraq-guide](https://github.com/mohammadalali-ci/azraq-guide)
+
+## Run locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/mohammadalali-ci/azraq-guide.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd azraq-guide
+   ```
+
+3. Install dependencies if the project uses a package manager:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server using the command defined in `package.json`:
+
+   ```bash
+   npm run dev
+   ```
+
+> The commands above assume a Node.js-based project. Check the repository configuration if your local setup uses a different workflow.
+
+## Deployment
+
+The live version is hosted on Netlify.
+
+Updates pushed to the connected deployment branch can be published through the configured Netlify deployment workflow.
+
+## Data accuracy & safety
+
+Map information should be checked before being treated as authoritative.
+
+- Locations should be based on reliable information.
+- Routes should avoid buildings, restricted areas, and unsafe passages.
+- Users should follow local guidance and respect access restrictions.
+- GPS accuracy may vary depending on the device and available signal.
+
+## Contributing
+
+Suggestions, corrections, and improvements are welcome.
+
+If you find an incorrect location, a missing destination, or a technical issue, please open an issue in the repository.
+
+## License
+
+Please refer to the repository's license file for the terms governing the use and distribution of this project.
+
+---
+
+\<p align="center">
+&#x20; \<strong>AZRAQ GUIDE\</strong>
+&#x20; \<br>
+&#x20; Making places easier to find.
+\</p>
